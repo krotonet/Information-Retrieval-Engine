@@ -35,7 +35,7 @@ Search endpoints accept a `query` parameter and return ranked results as JSON.
 
 ## Configuration
 
-The backend expects the Word2Vec model, inverted-index posting files, and supporting pickle files (document lengths, titles, PageRank, and page views) in a data directory. Set the `SEARCH_DATA_DIR` environment variable to that directory before running the backend; it defaults to the current directory.
+The backend expects the Word2Vec model, inverted-index posting files, and supporting pickle files (document lengths, titles, PageRank, and page views) in the working directory from which it is run, using relative paths.
 
 ## Evaluation
 
