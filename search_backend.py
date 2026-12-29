@@ -8,18 +8,18 @@ from nltk.corpus import stopwords
 
 from inverted_index_gcp import *
 
-model = KeyedVectors.load_word2vec_format("/home/kathyagafonov/vector.bin", binary=True)
+model = KeyedVectors.load_word2vec_format("vector.bin", binary=True)
 
 nltk.download('stopwords')
 
 # Paths to run on the machine
-text_path = "/home/kathyagafonov/postings_gcp_text/"
-anchor_path = "/home/kathyagafonov/postings_gcp_anchor/"
-title_path = "/home/kathyagafonov/postings_gcp_title/"
-page_views_path = '/home/kathyagafonov/page_views_2021_08.pkl'
-DL_path = "/home/kathyagafonov/doc_length_dict.pkl"
-titles_dict_path = "/home/kathyagafonov/titles_dict.pkl"
-page_rank = "/home/kathyagafonov/page_rank_dict.pkl"
+text_path = "postings_gcp_text/"
+anchor_path = "postings_gcp_anchor/"
+title_path = "postings_gcp_title/"
+page_views_path = 'page_views_2021_08.pkl'
+DL_path = "doc_length_dict.pkl"
+titles_dict_path = "titles_dict.pkl"
+page_rank = "page_rank_dict.pkl"
 
 # Reading the inverse indexes into local variables
 inverted_text = InvertedIndex.read_index(text_path, "index_text")
