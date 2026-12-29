@@ -31,7 +31,7 @@ Search endpoints accept a `query` parameter and return ranked results as JSON.
 - `search_backend.py` - Index loading, query processing, query expansion, and ranking.
 - `inverted_index_gcp.py` - Inverted index implementation backed by Google Cloud Storage.
 - `testings.py` - Evaluation code, including MAP@40 scoring.
-- `startup_script.sh` and `run_frontend_in_gcp.sh` - Google Cloud Platform virtual machine deployment scripts.
+- `startup_script_gcp.sh` and `run_frontend_in_gcp.sh` - Google Cloud Platform virtual machine deployment scripts.
 
 ## Configuration
 
